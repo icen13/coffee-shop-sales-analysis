@@ -42,20 +42,16 @@ Google Colab
 GitHub
 
 
-Results
+## Results
 
-Figure 1. Total Quantity Sold by Product Category
-
-Total quantity sold by product category
-
+### Figure 1. Total Quantity Sold by Product Category
+![Figure 1](images/figure1.png)
 
 The chart shows that Coffee has the highest total quantity sold, followed by Tea. The other product categories have lower sales quantities. This suggests that coffee and tea are the main contributors to product sales volume in this dataset.
 
 
-Figure 2. Number of Transactions by Hour
-
-Number of transactions by hour
-
+### Figure 2. Number of Transactions by Hour
+![Figure 2](images/figure2.png)
 
 The hourly transaction chart shows that transaction activity changes throughout the day. The number of transactions is higher during some earlier hours and then drops noticeably, remaining lower during later hours.
 
