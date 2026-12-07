@@ -94,13 +94,11 @@ The original dataset used in this project is available in the data folder.
 
 ## Notebook
 
-The complete Python analysis is available in the Jupyter Notebook below.
-
-[Open Jupyter Notebook](notebook/0153B046.ipynb)
+[View Jupyter Notebook](notebook/0153B046.ipynb)
 
 ## My Colab Notebook
 
-The notebook can also be accessed through Google Colab by opening the Jupyter Notebook file above.
+[Open My Colab Notebook](https://colab.research.google.com/github/icen13/coffee-shop-sales-analysis/blob/main/notebook/0153B046.ipynb)
 
 ## Project Demonstration Video
 
