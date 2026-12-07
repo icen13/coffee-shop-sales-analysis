@@ -1,5 +1,8 @@
 # ☕ Coffee Shop Sales Analysis
 
+- **Name:** 唐玉珍
+- **Student ID:** 0153B046
+
 ## About Me
 I am a student learning how Python can be used to explore and understand real-world sales data through analysis and visualization.
 
