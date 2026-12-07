@@ -1,46 +1,134 @@
 Coffee Shop Sales Analysis
 
-1. Project Overview
+About Me
 
-This project analyzes coffee shop sales data using Python. The purpose is to identify sales patterns based on product categories and transaction times.
+I am a student learning how Python can be used to explore and understand real-world sales data. This project is part of my practice in data analysis and visualization.
 
-2. Research Question
 
-How do product types, purchase times, and store locations influence coffee shop sales patterns?
+My Question
 
-3. Dataset Information
+How do product categories, transaction times, and store locations relate to coffee shop sales patterns?
 
-- Dataset: Coffee Shop Sales Dataset
-- Source: Kaggle
-- Total Records: 149,116 transactions
-- Total Columns: 11
-- Format: Excel (.xlsx)
 
-4. Tools and Libraries
+My Dataset
 
-- Python
-- Pandas
-- Matplotlib
-- Google Colab
+This project uses the Coffee Shop Sales Dataset.
 
-5. Data Analysis and Visualization
 
-Figure 1: Total Sales Quantity by Product Category
 
-The analysis shows that Coffee has the highest sales quantity, followed by Tea and Bakery.
+Source: Kaggle
 
-Figure 2: Number of Transactions by Hour
+Number of records: 149,116 transactions
 
-The analysis shows that transaction activity is relatively high during the morning hours and decreases later in the day.
+Number of columns: 11
 
-6. Conclusion
+File format: Excel (.xlsx)
 
-The preliminary analysis indicates that product category and purchase time are useful factors for understanding coffee shop sales patterns.
 
-7. Notebook
+The dataset contains transaction information such as dates, times, store locations, product categories, product details, and sales quantities.
 
-The Python notebook will contain the data processing, analysis, and visualization steps.
 
-8. AI Assistance
+Python Tools
 
-ChatGPT was used as a learning assistant to help understand Python programming and data visualization.
+
+Python
+
+pandas
+
+matplotlib
+
+Google Colab
+
+GitHub
+
+
+Results
+
+Figure 1. Total Quantity Sold by Product Category
+
+Total quantity sold by product category
+
+
+The chart shows that Coffee has the highest total quantity sold, followed by Tea. The other product categories have lower sales quantities. This suggests that coffee and tea are the main contributors to product sales volume in this dataset.
+
+
+Figure 2. Number of Transactions by Hour
+
+Number of transactions by hour
+
+
+The hourly transaction chart shows that transaction activity changes throughout the day. The number of transactions is higher during some earlier hours and then drops noticeably, remaining lower during later hours.
+
+
+Code I Can Explain
+
+1. Import pandas
+
+import pandas as pd
+
+This imports the pandas library and gives it the shorter name pd. Pandas helps read, organize, and analyze tabular data.
+
+
+2. Read the Excel dataset
+
+df = pd.read_excel("coffee_shop_sales.xlsx")
+
+This reads the Excel file and stores the dataset in a pandas DataFrame named df.
+
+
+3. Check the dataset size
+
+print(df.shape)
+
+This displays the number of rows and columns in the dataset. In this project, the dataset contains 149,116 rows and 11 columns.
+
+
+4. Preview the first five rows
+
+df.head()
+
+This displays the first five rows so I can check the data and column names.
+
+
+How I Used GenAI
+
+I used ChatGPT as a learning assistant to help me understand Python code, troubleshoot errors, organize the project, and improve my explanations of the charts. I reviewed the code and outputs in Google Colab as part of my learning process.
+
+
+What I Learned
+
+Through this project, I practiced how to:
+
+
+
+Read an Excel dataset using pandas.
+
+Check the size and preview the contents of a dataset.
+
+Explore sales patterns by product category and transaction hour.
+
+Create and interpret data visualizations.
+
+Organize a Python project using GitHub.
+
+Explain the purpose of Python code and the results of an analysis.
+
+
+Notebook
+
+Open the Jupyter Notebook on GitHub
+
+
+Open the notebook in Google Colab
+
+
+Project Demonstration Video
+
+A project demonstration video will be added here.
+
+
+The video should show the GitHub repository, open and run the notebook, explain both figures, and describe at least one section of Python code.
+
+
+Suggested filename: video/project_demo.mp4
+
