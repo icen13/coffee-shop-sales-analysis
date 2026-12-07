@@ -104,5 +104,5 @@ The original dataset used in this project is available in the data folder.
 
 This project includes a demonstration video showing the GitHub repository, Python notebook, code explanation, and data visualizations.
 
-**Video file:** `video/project_demo(1).mp4`
+**Video file:** `video/project_demo.mp4`
 
